@@ -45,6 +45,7 @@ A collection of resources for language learners.
 ## Apps
 
 - [Duolingo](https://www.duolingo.com/) - Exercises and lessons in random order
+- [JLPT Read](https://jlptread.com/app) - Japanese graded reader (JLPT N5–N1) with furigana, audio, and 6-language translations on Web, iOS, and Android
 - [LingQ](https://www.lingq.com/en/) - Steve Kauffman's app
 - [Lingvist](https://lingvist.com/) - Allows you to improve and track progress on vocabulary on complex topics
 
