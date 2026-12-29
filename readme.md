@@ -47,6 +47,7 @@ A collection of resources for language learners.
 - [Duolingo](https://www.duolingo.com/) - Exercises and lessons in random order
 - [LingQ](https://www.lingq.com/en/) - Steve Kauffman's app
 - [Lingvist](https://lingvist.com/) - Allows you to improve and track progress on vocabulary on complex topics
+- [Lingo Arena](https://lingo-arena.com/) - Language-learning app for English and French (CEFR A1-C2) and Japanese (JLPT N5-N1), with level-matched vocabulary and grammar practice, AI explanations for every question, four-skill practice, and real-time conversation by text or voice with corrections.
 
 ## Web APIs
 
